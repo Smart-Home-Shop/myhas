@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0
+
+- The portal now shows which updates are waiting in Home Assistant: Home
+  Assistant itself, the operating system, the apps and other integrations.
+  The instance list shows how many, and the instance page lists them.
+
 ## 0.5.0
 
 - The agent finds Home Assistant by itself, also when Home Assistant
