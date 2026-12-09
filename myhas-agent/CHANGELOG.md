@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.0
+
+- You can install updates from the portal. Open the myhas.io page in the
+  Home Assistant sidebar and turn on **Allow updates from myhas.io**. It is
+  off until you turn it on. Only the owner of the instance gets the Install
+  buttons in the portal.
+- The app installs only updates that Home Assistant already offers.
+  Home Assistant makes no backup first, the same as its own Update button.
+
 ## 0.6.0
 
 - The portal now shows which updates are waiting in Home Assistant: Home
