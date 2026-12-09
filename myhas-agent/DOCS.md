@@ -135,6 +135,16 @@ The address is random, but it isn't a secret. Home Assistant's own login
 protects it, so use strong passwords and turn on multi-factor
 authentication for your Home Assistant users.
 
+## Keep it up to date
+
+Home Assistant can install each new version of the app for you:
+
+1. Go to **Settings → Apps** and select **myhas.io**.
+2. On the **Info** tab, turn on **Auto update**.
+
+Without it, Home Assistant shows a new version at the top of **Settings**,
+and you install it there.
+
 ## Manage your Home Assistant in the portal
 
 In the portal at <https://portal.myhas.io> you can:
