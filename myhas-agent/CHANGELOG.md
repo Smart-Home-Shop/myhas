@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.1
+
+- The app now connects to a Home Assistant that serves HTTPS, for example
+  with its own certificate or a self-signed one. It skips the certificate
+  check only for Home Assistant on its own host, after it has checked that
+  the address answers like Home Assistant. The connection to myhas.io still
+  checks its certificate.
+- Pressing Install right after Home Assistant refused an update no longer
+  says that another install is busy.
+
 ## 0.7.0
 
 - You can install updates from the portal. Open the myhas.io page in the

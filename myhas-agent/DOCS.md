@@ -207,7 +207,7 @@ Apps → myhas.io**), then look at the status page and the **Log** tab.
 The agent is connected, but it can't reach Home Assistant. This happens
 while Home Assistant restarts. Wait a minute and try again. If it lasts, the
 status page says why, for example when Home Assistant listens only on
-127.0.0.1 or uses HTTPS.
+127.0.0.1 or its HTTPS connection fails.
 
 **The address shows "Remote access is off".**
 Turn remote access on for this Home Assistant in the portal.
@@ -238,6 +238,9 @@ The log never holds your passwords or the device key.
 - The app has access to the Home Assistant API. Only the agent uses it,
   inside the app, for **Fix it for me**. myhas.io can't use it, and the
   agent never passes the token on.
+- When Home Assistant serves HTTPS, the agent connects to it over HTTPS
+  without checking its certificate. It does this only for Home Assistant on
+  its own host, and only after the address answers like Home Assistant.
 - At its first start, the agent makes a device key. The key is in the data
   of the app (`/data/identity.key`) and never leaves your Home Assistant.
   The agent proves who it is with this key at each connection.
